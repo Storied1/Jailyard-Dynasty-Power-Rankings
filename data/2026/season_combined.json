@@ -11,11 +11,11 @@
       "username": "GauchoTrain",
       "team_name": "The Boonist Monks",
       "final_record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 2,
         "ties": 0,
-        "fpts": 1534.76,
-        "fpts_against": 1387.14
+        "fpts": 1717.42,
+        "fpts_against": 1527.94
       }
     },
     "2": {
@@ -24,11 +24,11 @@
       "username": "bchodos",
       "team_name": "Kittler on the Roof",
       "final_record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 2,
         "ties": 0,
-        "fpts": 1565.54,
-        "fpts_against": 1304.92
+        "fpts": 1708.64,
+        "fpts_against": 1378.1
       }
     },
     "3": {
@@ -38,10 +38,10 @@
       "team_name": "House of Harlow",
       "final_record": {
         "wins": 3,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "fpts": 1105.38,
-        "fpts_against": 1319.6
+        "fpts": 1232.82,
+        "fpts_against": 1472.44
       }
     },
     "4": {
@@ -51,10 +51,10 @@
       "team_name": "Noble FFT",
       "final_record": {
         "wins": 8,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "fpts": 1612.52,
-        "fpts_against": 1384.04
+        "fpts": 1748.06,
+        "fpts_against": 1539.22
       }
     },
     "5": {
@@ -64,10 +64,10 @@
       "team_name": "The Legion of Bouz",
       "final_record": {
         "wins": 4,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "fpts": 1319.72,
-        "fpts_against": 1337.76
+        "fpts": 1441.88,
+        "fpts_against": 1500.32
       }
     },
     "6": {
@@ -76,11 +76,11 @@
       "username": "ToreroGaucho",
       "team_name": "Rasheeing the Scene",
       "final_record": {
-        "wins": 1,
+        "wins": 2,
         "losses": 9,
         "ties": 0,
-        "fpts": 1236.5,
-        "fpts_against": 1432.3
+        "fpts": 1368.36,
+        "fpts_against": 1517.68
       }
     },
     "7": {
@@ -89,11 +89,11 @@
       "username": "Chudders",
       "team_name": "Chudders Football Team",
       "final_record": {
-        "wins": 2,
+        "wins": 3,
         "losses": 8,
         "ties": 0,
-        "fpts": 1366.14,
-        "fpts_against": 1442.72
+        "fpts": 1521.32,
+        "fpts_against": 1578.26
       }
     },
     "8": {
@@ -102,11 +102,11 @@
       "username": "rango_",
       "team_name": "MHJTIME",
       "final_record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 0,
-        "fpts": 1596.18,
-        "fpts_against": 1338.62
+        "fpts": 1758.74,
+        "fpts_against": 1460.78
       }
     },
     "9": {
@@ -116,10 +116,10 @@
       "team_name": "Father Time ",
       "final_record": {
         "wins": 7,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "fpts": 1302.48,
-        "fpts_against": 1308.64
+        "fpts": 1443.28,
+        "fpts_against": 1491.3
       }
     },
     "10": {
@@ -128,11 +128,11 @@
       "username": "bLaker24",
       "team_name": "General Ken-obi",
       "final_record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 0,
-        "fpts": 1545.26,
-        "fpts_against": 1450.48
+        "fpts": 1698.1,
+        "fpts_against": 1577.92
       }
     },
     "11": {
@@ -142,10 +142,10 @@
       "team_name": "Sleeping Giants",
       "final_record": {
         "wins": 1,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "fpts": 996.66,
-        "fpts_against": 1385.2
+        "fpts": 1082.04,
+        "fpts_against": 1517.06
       }
     },
     "12": {
@@ -155,10 +155,10 @@
       "team_name": "Ghastly Grayskull Gang",
       "final_record": {
         "wins": 4,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "fpts": 1267.62,
-        "fpts_against": 1357.34
+        "fpts": 1340.8,
+        "fpts_against": 1500.44
       }
     }
   },
@@ -8611,9 +8611,25 @@
           "matchup_id": 1,
           "team1": {
             "roster_id": 1,
-            "points": 44.96,
+            "points": 182.66,
             "projected": 0,
             "top_starters": [
+              {
+                "pid": "7588",
+                "name": "Javonte Williams",
+                "position": "RB",
+                "team": "DAL",
+                "points": 22.6,
+                "projected": 0
+              },
+              {
+                "pid": "1466",
+                "name": "Travis Kelce",
+                "position": "TE",
+                "team": "KC",
+                "points": 22.4,
+                "projected": 0
+              },
               {
                 "pid": "9758",
                 "name": "C.J. Stroud",
@@ -8623,42 +8639,26 @@
                 "projected": 0
               },
               {
-                "pid": "10892",
-                "name": "Will Anderson Jr.",
-                "position": "DL",
-                "team": "HOU",
-                "points": 16.5,
-                "projected": 0
-              },
-              {
-                "pid": "11685",
-                "name": "Kamari Lassiter",
-                "position": "DB",
-                "team": "HOU",
-                "points": 7.0,
-                "projected": 0
-              },
-              {
-                "pid": "8138",
-                "name": "James Cook III",
-                "position": "RB",
-                "team": "BUF",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "7588",
-                "name": "Javonte Williams",
-                "position": "RB",
+                "pid": "8137",
+                "name": "George Pickens",
+                "position": "WR",
                 "team": "DAL",
-                "points": 0.0,
+                "points": 20.3,
+                "projected": 0
+              },
+              {
+                "pid": "CHI",
+                "name": "Chicago Bears",
+                "position": "DEF",
+                "team": "CHI",
+                "points": 19.0,
                 "projected": 0
               }
             ]
           },
           "team2": {
             "roster_id": 9,
-            "points": 0,
+            "points": 140.8,
             "projected": 0,
             "top_starters": [
               {
@@ -8666,23 +8666,15 @@
                 "name": "Brock Purdy",
                 "position": "QB",
                 "team": "SF",
-                "points": 0.0,
+                "points": 22.2,
                 "projected": 0
               },
               {
-                "pid": "8228",
-                "name": "Jaylen Warren",
-                "position": "RB",
-                "team": "PIT",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "11576",
-                "name": "Braelon Allen",
-                "position": "RB",
-                "team": "NYJ",
-                "points": 0.0,
+                "pid": "6125",
+                "name": "Jeffery Simmons",
+                "position": "DT",
+                "team": "CHI",
+                "points": 21.5,
                 "projected": 0
               },
               {
@@ -8690,7 +8682,7 @@
                 "name": "Ladd McConkey",
                 "position": "WR",
                 "team": "LAC",
-                "points": 0.0,
+                "points": 17.2,
                 "projected": 0
               },
               {
@@ -8698,7 +8690,15 @@
                 "name": "Tetairoa McMillan",
                 "position": "WR",
                 "team": "CAR",
-                "points": 0.0,
+                "points": 16.1,
+                "projected": 0
+              },
+              {
+                "pid": "11786",
+                "name": "Cam Little",
+                "position": "K",
+                "team": "JAX",
+                "points": 13.8,
                 "projected": 0
               }
             ]
@@ -8709,9 +8709,25 @@
           "matchup_id": 6,
           "team1": {
             "roster_id": 2,
-            "points": 21.7,
+            "points": 143.1,
             "projected": 0,
             "top_starters": [
+              {
+                "pid": "13337",
+                "name": "Emmett Johnson",
+                "position": "RB",
+                "team": "KC",
+                "points": 22.3,
+                "projected": 0
+              },
+              {
+                "pid": "6770",
+                "name": "Joe Burrow",
+                "position": "QB",
+                "team": "CIN",
+                "points": 19.9,
+                "projected": 0
+              },
               {
                 "pid": "HOU",
                 "name": "Houston Texans",
@@ -8721,42 +8737,26 @@
                 "projected": 0
               },
               {
-                "pid": "6813",
-                "name": "Jonathan Taylor",
-                "position": "RB",
-                "team": "IND",
-                "points": 4.7,
+                "pid": "4217",
+                "name": "George Kittle",
+                "position": "TE",
+                "team": "SF",
+                "points": 16.9,
                 "projected": 0
               },
               {
-                "pid": "6770",
-                "name": "Joe Burrow",
-                "position": "QB",
-                "team": "CIN",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "13337",
-                "name": "Emmett Johnson",
-                "position": "RB",
-                "team": "KC",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "8146",
-                "name": "Garrett Wilson",
-                "position": "WR",
-                "team": "NYJ",
-                "points": 0.0,
+                "pid": "13453",
+                "name": "Jacob Rodriguez",
+                "position": "LB",
+                "team": "MIA",
+                "points": 15.5,
                 "projected": 0
               }
             ]
           },
           "team2": {
             "roster_id": 12,
-            "points": 0,
+            "points": 73.18,
             "projected": 0,
             "top_starters": [
               {
@@ -8764,7 +8764,7 @@
                 "name": "Fernando Mendoza",
                 "position": "QB",
                 "team": "LV",
-                "points": 0.0,
+                "points": 23.88,
                 "projected": 0
               },
               {
@@ -8772,31 +8772,31 @@
                 "name": "Omarion Hampton",
                 "position": "RB",
                 "team": "LAC",
-                "points": 0.0,
+                "points": 9.8,
                 "projected": 0
               },
               {
-                "pid": "6806",
-                "name": "J.K. Dobbins",
-                "position": "RB",
-                "team": "DEN",
-                "points": 0.0,
+                "pid": "13377",
+                "name": "Arvell Reese",
+                "position": "LB",
+                "team": "NYG",
+                "points": 8.5,
                 "projected": 0
               },
               {
-                "pid": "5846",
-                "name": "DK Metcalf",
-                "position": "WR",
+                "pid": "PIT",
+                "name": "Pittsburgh Steelers",
+                "position": "DEF",
                 "team": "PIT",
-                "points": 0.0,
+                "points": 7.0,
                 "projected": 0
               },
               {
-                "pid": "13294",
-                "name": "Makai Lemon",
-                "position": "WR",
-                "team": "PHI",
-                "points": 0.0,
+                "pid": "7648",
+                "name": "Nick Bolton",
+                "position": "LB",
+                "team": "KC",
+                "points": 5.5,
                 "projected": 0
               }
             ]
@@ -8807,31 +8807,39 @@
           "matchup_id": 3,
           "team1": {
             "roster_id": 3,
-            "points": 0,
+            "points": 127.44,
             "projected": 0,
             "top_starters": [
-              {
-                "pid": "1373",
-                "name": "Geno Smith",
-                "position": "QB",
-                "team": "NYJ",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "12534",
-                "name": "Kyle Monangai",
-                "position": "RB",
-                "team": "CHI",
-                "points": 0.0,
-                "projected": 0
-              },
               {
                 "pid": "13345",
                 "name": "Jonah Coleman",
                 "position": "RB",
                 "team": "DEN",
-                "points": 0.0,
+                "points": 32.9,
+                "projected": 0
+              },
+              {
+                "pid": "1373",
+                "name": "Geno Smith",
+                "position": "QB",
+                "team": "NYJ",
+                "points": 19.44,
+                "projected": 0
+              },
+              {
+                "pid": "13968",
+                "name": "Drew Stevens",
+                "position": "K",
+                "team": "WAS",
+                "points": 18.7,
+                "projected": 0
+              },
+              {
+                "pid": "DEN",
+                "name": "Denver Broncos",
+                "position": "DEF",
+                "team": "DEN",
+                "points": 18.0,
                 "projected": 0
               },
               {
@@ -8839,54 +8847,38 @@
                 "name": "Antonio Williams",
                 "position": "WR",
                 "team": "WAS",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "12519",
-                "name": "Luther Burden III",
-                "position": "WR",
-                "team": "CHI",
-                "points": 0.0,
+                "points": 16.7,
                 "projected": 0
               }
             ]
           },
           "team2": {
             "roster_id": 10,
-            "points": 14.7,
+            "points": 152.84,
             "projected": 0,
             "top_starters": [
               {
-                "pid": "7569",
-                "name": "Nico Collins",
+                "pid": "6786",
+                "name": "CeeDee Lamb",
                 "position": "WR",
-                "team": "HOU",
-                "points": 13.3,
+                "team": "DAL",
+                "points": 24.7,
                 "projected": 0
               },
               {
-                "pid": "12185",
-                "name": "Spencer Shrader",
-                "position": "K",
-                "team": "IND",
-                "points": 1.4,
+                "pid": "13363",
+                "name": "David Bailey",
+                "position": "LB",
+                "team": "NYJ",
+                "points": 19.5,
                 "projected": 0
               },
               {
-                "pid": "7523",
-                "name": "Trevor Lawrence",
-                "position": "QB",
-                "team": "JAX",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "4034",
-                "name": "Christian McCaffrey",
-                "position": "RB",
-                "team": "SF",
-                "points": 0.0,
+                "pid": "8144",
+                "name": "Chris Olave",
+                "position": "WR",
+                "team": "NO",
+                "points": 15.7,
                 "projected": 0
               },
               {
@@ -8894,7 +8886,15 @@
                 "name": "Saquon Barkley",
                 "position": "RB",
                 "team": "PHI",
-                "points": 0.0,
+                "points": 13.5,
+                "projected": 0
+              },
+              {
+                "pid": "7569",
+                "name": "Nico Collins",
+                "position": "WR",
+                "team": "HOU",
+                "points": 13.3,
                 "projected": 0
               }
             ]
@@ -8905,31 +8905,39 @@
           "matchup_id": 2,
           "team1": {
             "roster_id": 4,
-            "points": 0,
+            "points": 135.54,
             "projected": 0,
             "top_starters": [
+              {
+                "pid": "8267",
+                "name": "Nakobe Dean",
+                "position": "LB",
+                "team": "LV",
+                "points": 19.0,
+                "projected": 0
+              },
+              {
+                "pid": "7042",
+                "name": "Tyler Bass",
+                "position": "K",
+                "team": "BUF",
+                "points": 17.7,
+                "projected": 0
+              },
+              {
+                "pid": "8155",
+                "name": "Breece Hall",
+                "position": "RB",
+                "team": "NYJ",
+                "points": 17.5,
+                "projected": 0
+              },
               {
                 "pid": "11560",
                 "name": "Caleb Williams",
                 "position": "QB",
                 "team": "CHI",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "6790",
-                "name": "D'Andre Swift",
-                "position": "RB",
-                "team": "CHI",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "12495",
-                "name": "Ollie Gordon II",
-                "position": "RB",
-                "team": "MIA",
-                "points": 0.0,
+                "points": 15.34,
                 "projected": 0
               },
               {
@@ -8937,38 +8945,22 @@
                 "name": "Zay Flowers",
                 "position": "WR",
                 "team": "BAL",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "6794",
-                "name": "Justin Jefferson",
-                "position": "WR",
-                "team": "MIN",
-                "points": 0.0,
+                "points": 12.4,
                 "projected": 0
               }
             ]
           },
           "team2": {
             "roster_id": 7,
-            "points": 0,
+            "points": 155.18,
             "projected": 0,
             "top_starters": [
-              {
-                "pid": "12545",
-                "name": "Tyler Shough",
-                "position": "QB",
-                "team": "NO",
-                "points": 0.0,
-                "projected": 0
-              },
               {
                 "pid": "9221",
                 "name": "Jahmyr Gibbs",
                 "position": "RB",
                 "team": "DET",
-                "points": 0.0,
+                "points": 25.8,
                 "projected": 0
               },
               {
@@ -8976,7 +8968,15 @@
                 "name": "Ashton Jeanty",
                 "position": "RB",
                 "team": "LV",
-                "points": 0.0,
+                "points": 25.4,
+                "projected": 0
+              },
+              {
+                "pid": "12545",
+                "name": "Tyler Shough",
+                "position": "QB",
+                "team": "NO",
+                "points": 15.28,
                 "projected": 0
               },
               {
@@ -8984,26 +8984,26 @@
                 "name": "Parker Washington",
                 "position": "WR",
                 "team": "JAX",
-                "points": 0.0,
+                "points": 14.3,
                 "projected": 0
               },
               {
-                "pid": "12514",
-                "name": "Emeka Egbuka",
+                "pid": "13279",
+                "name": "Carnell Tate",
                 "position": "WR",
-                "team": "TB",
-                "points": 0.0,
+                "team": "TEN",
+                "points": 13.8,
                 "projected": 0
               }
             ]
           },
-          "winner": null
+          "winner": 7
         },
         {
           "matchup_id": 5,
           "team1": {
             "roster_id": 5,
-            "points": 0,
+            "points": 122.16,
             "projected": 0,
             "top_starters": [
               {
@@ -9011,23 +9011,7 @@
                 "name": "Patrick Mahomes",
                 "position": "QB",
                 "team": "KC",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "12481",
-                "name": "Cam Skattebo",
-                "position": "RB",
-                "team": "NYG",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "4199",
-                "name": "Aaron Jones Sr.",
-                "position": "RB",
-                "team": "MIN",
-                "points": 0.0,
+                "points": 24.96,
                 "projected": 0
               },
               {
@@ -9035,7 +9019,7 @@
                 "name": "Amon-Ra St. Brown",
                 "position": "WR",
                 "team": "DET",
-                "points": 0.0,
+                "points": 12.2,
                 "projected": 0
               },
               {
@@ -9043,22 +9027,588 @@
                 "name": "Jakobi Meyers",
                 "position": "WR",
                 "team": "JAX",
-                "points": 0.0,
+                "points": 11.5,
+                "projected": 0
+              },
+              {
+                "pid": "5119",
+                "name": "Jason Sanders",
+                "position": "K",
+                "team": "NYJ",
+                "points": 11.0,
+                "projected": 0
+              },
+              {
+                "pid": "4199",
+                "name": "Aaron Jones Sr.",
+                "position": "RB",
+                "team": "MIN",
+                "points": 10.8,
                 "projected": 0
               }
             ]
           },
           "team2": {
             "roster_id": 8,
-            "points": 6.0,
+            "points": 162.56,
             "projected": 0,
             "top_starters": [
               {
-                "pid": "3451",
-                "name": "Ka'imi Fairbairn",
+                "pid": "7594",
+                "name": "Chuba Hubbard",
+                "position": "RB",
+                "team": "CAR",
+                "points": 26.0,
+                "projected": 0
+              },
+              {
+                "pid": "2216",
+                "name": "Mike Evans",
+                "position": "WR",
+                "team": "SF",
+                "points": 19.9,
+                "projected": 0
+              },
+              {
+                "pid": "3198",
+                "name": "Derrick Henry",
+                "position": "RB",
+                "team": "BAL",
+                "points": 17.1,
+                "projected": 0
+              },
+              {
+                "pid": "11566",
+                "name": "Jayden Daniels",
+                "position": "QB",
+                "team": "WAS",
+                "points": 17.06,
+                "projected": 0
+              },
+              {
+                "pid": "11632",
+                "name": "Malik Nabers",
+                "position": "WR",
+                "team": "NYG",
+                "points": 15.0,
+                "projected": 0
+              }
+            ]
+          },
+          "winner": 8
+        },
+        {
+          "matchup_id": 4,
+          "team1": {
+            "roster_id": 6,
+            "points": 131.86,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "6118",
+                "name": "Quinnen Williams",
+                "position": "DT",
+                "team": "DAL",
+                "points": 23.5,
+                "projected": 0
+              },
+              {
+                "pid": "11584",
+                "name": "Bucky Irving",
+                "position": "RB",
+                "team": "TB",
+                "points": 17.5,
+                "projected": 0
+              },
+              {
+                "pid": "4984",
+                "name": "Josh Allen",
+                "position": "QB",
+                "team": "BUF",
+                "points": 14.16,
+                "projected": 0
+              },
+              {
+                "pid": "8134",
+                "name": "Khalil Shakir",
+                "position": "WR",
+                "team": "BUF",
+                "points": 12.8,
+                "projected": 0
+              },
+              {
+                "pid": "DET",
+                "name": "Detroit Lions",
+                "position": "DEF",
+                "team": "DET",
+                "points": 9.0,
+                "projected": 0
+              }
+            ]
+          },
+          "team2": {
+            "roster_id": 11,
+            "points": 85.38,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "12483",
+                "name": "Jack Bech",
+                "position": "WR",
+                "team": "LV",
+                "points": 18.8,
+                "projected": 0
+              },
+              {
+                "pid": "13833",
+                "name": "Dominic Zvada",
                 "position": "K",
+                "team": "NYG",
+                "points": 16.0,
+                "projected": 0
+              },
+              {
+                "pid": "11705",
+                "name": "Tykee Smith",
+                "position": "DB",
+                "team": "TB",
+                "points": 11.5,
+                "projected": 0
+              },
+              {
+                "pid": "9504",
+                "name": "Kayshon Boutte",
+                "position": "WR",
                 "team": "HOU",
-                "points": 6.0,
+                "points": 11.0,
+                "projected": 0
+              },
+              {
+                "pid": "13379",
+                "name": "Josiah Trotter",
+                "position": "LB",
+                "team": "TB",
+                "points": 11.0,
+                "projected": 0
+              }
+            ]
+          },
+          "winner": 6
+        }
+      ],
+      "standings": [
+        {
+          "roster_id": 1,
+          "wins": 9,
+          "losses": 2,
+          "ties": 0,
+          "pf": 1717.4199999999998,
+          "pa": 1527.9399999999998,
+          "power_score": 1.0211,
+          "week_points": 182.66,
+          "power_rank": 1
+        },
+        {
+          "roster_id": 2,
+          "wins": 9,
+          "losses": 2,
+          "ties": 0,
+          "pf": 1708.6399999999999,
+          "pa": 1378.1000000000001,
+          "power_score": 0.9826,
+          "week_points": 143.1,
+          "power_rank": 2
+        },
+        {
+          "roster_id": 10,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pf": 1698.1000000000001,
+          "pa": 1577.9199999999998,
+          "power_score": 0.9818,
+          "week_points": 152.84,
+          "power_rank": 3
+        },
+        {
+          "roster_id": 8,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pf": 1758.7399999999998,
+          "pa": 1460.7800000000002,
+          "power_score": 0.9692,
+          "week_points": 162.56,
+          "power_rank": 4
+        },
+        {
+          "roster_id": 4,
+          "wins": 8,
+          "losses": 3,
+          "ties": 0,
+          "pf": 1748.06,
+          "pa": 1539.22,
+          "power_score": 0.9614,
+          "week_points": 135.54,
+          "power_rank": 5
+        },
+        {
+          "roster_id": 9,
+          "wins": 7,
+          "losses": 4,
+          "ties": 0,
+          "pf": 1443.28,
+          "pa": 1491.3,
+          "power_score": 0.8312,
+          "week_points": 140.8,
+          "power_rank": 6
+        },
+        {
+          "roster_id": 7,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pf": 1521.3200000000004,
+          "pa": 1578.2599999999998,
+          "power_score": 0.732,
+          "week_points": 155.18,
+          "power_rank": 7
+        },
+        {
+          "roster_id": 5,
+          "wins": 4,
+          "losses": 7,
+          "ties": 0,
+          "pf": 1441.88,
+          "pa": 1500.32,
+          "power_score": 0.7196,
+          "week_points": 122.16,
+          "power_rank": 8
+        },
+        {
+          "roster_id": 12,
+          "wins": 4,
+          "losses": 7,
+          "ties": 0,
+          "pf": 1340.8,
+          "pa": 1500.44,
+          "power_score": 0.6803,
+          "week_points": 73.18,
+          "power_rank": 9
+        },
+        {
+          "roster_id": 6,
+          "wins": 2,
+          "losses": 9,
+          "ties": 0,
+          "pf": 1368.3600000000001,
+          "pa": 1517.6800000000003,
+          "power_score": 0.6268,
+          "week_points": 131.86,
+          "power_rank": 10
+        },
+        {
+          "roster_id": 3,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pf": 1232.8200000000002,
+          "pa": 1472.4399999999996,
+          "power_score": 0.6155,
+          "week_points": 127.44,
+          "power_rank": 11
+        },
+        {
+          "roster_id": 11,
+          "wins": 1,
+          "losses": 10,
+          "ties": 0,
+          "pf": 1082.0400000000002,
+          "pa": 1517.06,
+          "power_score": 0.4784,
+          "week_points": 85.38,
+          "power_rank": 12
+        }
+      ],
+      "top_performers": [
+        {
+          "pid": "13345",
+          "name": "Jonah Coleman",
+          "position": "RB",
+          "team": "DEN",
+          "points": 32.9,
+          "roster_id": 3
+        },
+        {
+          "pid": "7594",
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "team": "CAR",
+          "points": 26.0,
+          "roster_id": 8
+        },
+        {
+          "pid": "9221",
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "team": "DET",
+          "points": 25.8,
+          "roster_id": 7
+        },
+        {
+          "pid": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
+          "points": 25.4,
+          "roster_id": 7
+        },
+        {
+          "pid": "4046",
+          "name": "Patrick Mahomes",
+          "position": "QB",
+          "team": "KC",
+          "points": 24.96,
+          "roster_id": 5
+        },
+        {
+          "pid": "6786",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "team": "DAL",
+          "points": 24.7,
+          "roster_id": 10
+        },
+        {
+          "pid": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "points": 23.88,
+          "roster_id": 12
+        },
+        {
+          "pid": "6118",
+          "name": "Quinnen Williams",
+          "position": "DT",
+          "team": "DAL",
+          "points": 23.5,
+          "roster_id": 6
+        },
+        {
+          "pid": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
+          "points": 22.6,
+          "roster_id": 1
+        },
+        {
+          "pid": "1466",
+          "name": "Travis Kelce",
+          "position": "TE",
+          "team": "KC",
+          "points": 22.4,
+          "roster_id": 1
+        }
+      ],
+      "bottom_performers": [
+        {
+          "pid": "13294",
+          "name": "Makai Lemon",
+          "position": "WR",
+          "team": "PHI",
+          "points": 0.8,
+          "roster_id": 12
+        },
+        {
+          "pid": "5846",
+          "name": "DK Metcalf",
+          "position": "WR",
+          "team": "PIT",
+          "points": 0.7,
+          "roster_id": 12
+        },
+        {
+          "pid": "12605",
+          "name": "Jacob Parrish",
+          "position": "DB",
+          "team": "TB",
+          "points": 0.5,
+          "roster_id": 3
+        }
+      ],
+      "highest_scorer": {
+        "roster_id": 1,
+        "points": 182.66
+      },
+      "lowest_scorer": {
+        "roster_id": 12,
+        "points": 73.18
+      }
+    },
+    {
+      "week": 12,
+      "is_playoff": false,
+      "matchups": [
+        {
+          "matchup_id": 1,
+          "team1": {
+            "roster_id": 1,
+            "points": 136.3,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "7588",
+                "name": "Javonte Williams",
+                "position": "RB",
+                "team": "DAL",
+                "points": 31.8,
+                "projected": 0
+              },
+              {
+                "pid": "11586",
+                "name": "Blake Corum",
+                "position": "RB",
+                "team": "LAR",
+                "points": 27.5,
+                "projected": 0
+              },
+              {
+                "pid": "11620",
+                "name": "Rome Odunze",
+                "position": "WR",
+                "team": "CHI",
+                "points": 23.7,
+                "projected": 0
+              },
+              {
+                "pid": "8138",
+                "name": "James Cook III",
+                "position": "RB",
+                "team": "BUF",
+                "points": 19.0,
+                "projected": 0
+              },
+              {
+                "pid": "2617",
+                "name": "Alex Singleton",
+                "position": "LB",
+                "team": "DEN",
+                "points": 12.0,
+                "projected": 0
+              }
+            ]
+          },
+          "team2": {
+            "roster_id": 4,
+            "points": 66.5,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "6790",
+                "name": "D'Andre Swift",
+                "position": "RB",
+                "team": "CHI",
+                "points": 25.7,
+                "projected": 0
+              },
+              {
+                "pid": "11560",
+                "name": "Caleb Williams",
+                "position": "QB",
+                "team": "CHI",
+                "points": 24.3,
+                "projected": 0
+              },
+              {
+                "pid": "7042",
+                "name": "Tyler Bass",
+                "position": "K",
+                "team": "BUF",
+                "points": 12.1,
+                "projected": 0
+              },
+              {
+                "pid": "12501",
+                "name": "Matthew Golden",
+                "position": "WR",
+                "team": "GB",
+                "points": 4.4,
+                "projected": 0
+              },
+              {
+                "pid": "9509",
+                "name": "Bijan Robinson",
+                "position": "RB",
+                "team": "ATL",
+                "points": 0.0,
+                "projected": 0
+              }
+            ]
+          },
+          "winner": 1
+        },
+        {
+          "matchup_id": 5,
+          "team1": {
+            "roster_id": 2,
+            "points": 75.0,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "13337",
+                "name": "Emmett Johnson",
+                "position": "RB",
+                "team": "KC",
+                "points": 17.6,
+                "projected": 0
+              },
+              {
+                "pid": "8150",
+                "name": "Kyren Williams",
+                "position": "RB",
+                "team": "LAR",
+                "points": 14.5,
+                "projected": 0
+              },
+              {
+                "pid": "8167",
+                "name": "Christian Watson",
+                "position": "WR",
+                "team": "GB",
+                "points": 14.5,
+                "projected": 0
+              },
+              {
+                "pid": "8280",
+                "name": "Nik Bonitto",
+                "position": "LB",
+                "team": "DEN",
+                "points": 11.0,
+                "projected": 0
+              },
+              {
+                "pid": "11533",
+                "name": "Brandon Aubrey",
+                "position": "K",
+                "team": "DAL",
+                "points": 9.9,
+                "projected": 0
+              }
+            ]
+          },
+          "team2": {
+            "roster_id": 8,
+            "points": 10.5,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "7627",
+                "name": "Greg Rousseau",
+                "position": "DE",
+                "team": "BUF",
+                "points": 10.5,
                 "projected": 0
               },
               {
@@ -9095,37 +9645,92 @@
               }
             ]
           },
-          "winner": 8
+          "winner": 2
         },
         {
-          "matchup_id": 4,
+          "matchup_id": 3,
           "team1": {
-            "roster_id": 6,
-            "points": 0,
+            "roster_id": 3,
+            "points": 50.9,
             "projected": 0,
             "top_starters": [
+              {
+                "pid": "12534",
+                "name": "Kyle Monangai",
+                "position": "RB",
+                "team": "CHI",
+                "points": 15.4,
+                "projected": 0
+              },
+              {
+                "pid": "13345",
+                "name": "Jonah Coleman",
+                "position": "RB",
+                "team": "DEN",
+                "points": 11.2,
+                "projected": 0
+              },
+              {
+                "pid": "7640",
+                "name": "Micah Parsons",
+                "position": "LB",
+                "team": "GB",
+                "points": 8.0,
+                "projected": 0
+              },
+              {
+                "pid": "DEN",
+                "name": "Denver Broncos",
+                "position": "DEF",
+                "team": "DEN",
+                "points": 7.0,
+                "projected": 0
+              },
+              {
+                "pid": "12519",
+                "name": "Luther Burden III",
+                "position": "WR",
+                "team": "CHI",
+                "points": 6.0,
+                "projected": 0
+              }
+            ]
+          },
+          "team2": {
+            "roster_id": 6,
+            "points": 33.44,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "11539",
+                "name": "Jake Bates",
+                "position": "K",
+                "team": "DET",
+                "points": 9.0,
+                "projected": 0
+              },
+              {
+                "pid": "6118",
+                "name": "Quinnen Williams",
+                "position": "DT",
+                "team": "DAL",
+                "points": 8.5,
+                "projected": 0
+              },
               {
                 "pid": "4984",
                 "name": "Josh Allen",
                 "position": "QB",
                 "team": "BUF",
-                "points": 0.0,
+                "points": 5.54,
                 "projected": 0
               },
               {
-                "pid": "11584",
-                "name": "Bucky Irving",
-                "position": "RB",
-                "team": "TB",
-                "points": 0.0,
-                "projected": 0
-              },
-              {
-                "pid": "7543",
-                "name": "Travis Etienne Jr.",
-                "position": "RB",
-                "team": "NO",
-                "points": 0.0,
+                "pid": "8134",
+                "name": "Khalil Shakir",
+                "position": "WR",
+                "team": "BUF",
+                "points": 4.8,
                 "projected": 0
               },
               {
@@ -9133,14 +9738,253 @@
                 "name": "Rashee Rice",
                 "position": "WR",
                 "team": "KC",
+                "points": 2.9,
+                "projected": 0
+              }
+            ]
+          },
+          "winner": 3
+        },
+        {
+          "matchup_id": 4,
+          "team1": {
+            "roster_id": 5,
+            "points": 106.44,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "7525",
+                "name": "DeVonta Smith",
+                "position": "WR",
+                "team": "PHI",
+                "points": 37.5,
+                "projected": 0
+              },
+              {
+                "pid": "3294",
+                "name": "Dak Prescott",
+                "position": "QB",
+                "team": "DAL",
+                "points": 26.54,
+                "projected": 0
+              },
+              {
+                "pid": "7547",
+                "name": "Amon-Ra St. Brown",
+                "position": "WR",
+                "team": "DET",
+                "points": 18.1,
+                "projected": 0
+              },
+              {
+                "pid": "4070",
+                "name": "T.J. Watt",
+                "position": "LB",
+                "team": "PIT",
+                "points": 12.5,
+                "projected": 0
+              },
+              {
+                "pid": "7526",
+                "name": "Jaylen Waddle",
+                "position": "WR",
+                "team": "DEN",
+                "points": 8.8,
+                "projected": 0
+              }
+            ]
+          },
+          "team2": {
+            "roster_id": 12,
+            "points": 67.1,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "PIT",
+                "name": "Pittsburgh Steelers",
+                "position": "DEF",
+                "team": "PIT",
+                "points": 30.0,
+                "projected": 0
+              },
+              {
+                "pid": "7648",
+                "name": "Nick Bolton",
+                "position": "LB",
+                "team": "KC",
+                "points": 19.0,
+                "projected": 0
+              },
+              {
+                "pid": "13294",
+                "name": "Makai Lemon",
+                "position": "WR",
+                "team": "PHI",
+                "points": 13.6,
+                "projected": 0
+              },
+              {
+                "pid": "13376",
+                "name": "Caleb Downs",
+                "position": "DB",
+                "team": "DAL",
+                "points": 4.5,
+                "projected": 0
+              },
+              {
+                "pid": "13269",
+                "name": "Fernando Mendoza",
+                "position": "QB",
+                "team": "LV",
+                "points": 0.0,
+                "projected": 0
+              }
+            ]
+          },
+          "winner": 5
+        },
+        {
+          "matchup_id": 6,
+          "team1": {
+            "roster_id": 7,
+            "points": 78.7,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "9221",
+                "name": "Jahmyr Gibbs",
+                "position": "RB",
+                "team": "DET",
+                "points": 45.7,
+                "projected": 0
+              },
+              {
+                "pid": "13371",
+                "name": "Dillon Thieneman",
+                "position": "DB",
+                "team": "CHI",
+                "points": 11.0,
+                "projected": 0
+              },
+              {
+                "pid": "KC",
+                "name": "Kansas City Chiefs",
+                "position": "DEF",
+                "team": "KC",
+                "points": 10.0,
+                "projected": 0
+              },
+              {
+                "pid": "2020",
+                "name": "Cairo Santos",
+                "position": "K",
+                "team": "CHI",
+                "points": 8.0,
+                "projected": 0
+              },
+              {
+                "pid": "7726",
+                "name": "Derrick Barnes",
+                "position": "LB",
+                "team": "DET",
+                "points": 5.0,
+                "projected": 0
+              }
+            ]
+          },
+          "team2": {
+            "roster_id": 9,
+            "points": 26.02,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "3163",
+                "name": "Jared Goff",
+                "position": "QB",
+                "team": "DET",
+                "points": 15.82,
+                "projected": 0
+              },
+              {
+                "pid": "8228",
+                "name": "Jaylen Warren",
+                "position": "RB",
+                "team": "PIT",
+                "points": 5.1,
+                "projected": 0
+              },
+              {
+                "pid": "6125",
+                "name": "Jeffery Simmons",
+                "position": "DT",
+                "team": "CHI",
+                "points": 4.5,
+                "projected": 0
+              },
+              {
+                "pid": "7600",
+                "name": "Pat Freiermuth",
+                "position": "TE",
+                "team": "PIT",
+                "points": 0.6,
+                "projected": 0
+              },
+              {
+                "pid": "11576",
+                "name": "Braelon Allen",
+                "position": "RB",
+                "team": "NYJ",
+                "points": 0.0,
+                "projected": 0
+              }
+            ]
+          },
+          "winner": 7
+        },
+        {
+          "matchup_id": 2,
+          "team1": {
+            "roster_id": 10,
+            "points": 30.0,
+            "projected": 0,
+            "top_starters": [
+              {
+                "pid": "6786",
+                "name": "CeeDee Lamb",
+                "position": "WR",
+                "team": "DAL",
+                "points": 16.9,
+                "projected": 0
+              },
+              {
+                "pid": "10859",
+                "name": "Sam LaPorta",
+                "position": "TE",
+                "team": "DET",
+                "points": 12.4,
+                "projected": 0
+              },
+              {
+                "pid": "4866",
+                "name": "Saquon Barkley",
+                "position": "RB",
+                "team": "PHI",
+                "points": 0.7,
+                "projected": 0
+              },
+              {
+                "pid": "7523",
+                "name": "Trevor Lawrence",
+                "position": "QB",
+                "team": "JAX",
                 "points": 0.0,
                 "projected": 0
               },
               {
-                "pid": "5045",
-                "name": "Courtland Sutton",
-                "position": "WR",
-                "team": "DEN",
+                "pid": "4034",
+                "name": "Christian McCaffrey",
+                "position": "RB",
+                "team": "SF",
                 "points": 0.0,
                 "projected": 0
               }
@@ -9148,15 +9992,15 @@
           },
           "team2": {
             "roster_id": 11,
-            "points": 11.0,
+            "points": 2.6,
             "projected": 0,
             "top_starters": [
               {
-                "pid": "9504",
-                "name": "Kayshon Boutte",
+                "pid": "12482",
+                "name": "Savion Williams",
                 "position": "WR",
-                "team": "HOU",
-                "points": 11.0,
+                "team": "GB",
+                "points": 2.6,
                 "projected": 0
               },
               {
@@ -9168,10 +10012,10 @@
                 "projected": 0
               },
               {
-                "pid": "9227",
-                "name": "Israel Abanikanda",
+                "pid": "11583",
+                "name": "Jonathon Brooks",
                 "position": "RB",
-                "team": "DAL",
+                "team": "CAR",
                 "points": 0.0,
                 "projected": 0
               },
@@ -9193,250 +10037,258 @@
               }
             ]
           },
-          "winner": 11
+          "winner": 10
         }
       ],
       "standings": [
         {
           "roster_id": 1,
-          "wins": 9,
+          "wins": 10,
           "losses": 2,
           "ties": 0,
-          "pf": 1579.7199999999998,
-          "pa": 1387.1399999999999,
-          "power_score": 1.0356,
-          "week_points": 44.96,
+          "pf": 1853.7199999999998,
+          "pa": 1594.4399999999998,
+          "power_score": 1.1048,
+          "week_points": 136.3,
           "power_rank": 1
         },
         {
           "roster_id": 2,
-          "wins": 9,
+          "wins": 10,
           "losses": 2,
           "ties": 0,
-          "pf": 1587.24,
-          "pa": 1304.92,
-          "power_score": 1.004,
-          "week_points": 21.7,
+          "pf": 1783.6399999999999,
+          "pa": 1388.6000000000001,
+          "power_score": 0.9851,
+          "week_points": 75.0,
           "power_rank": 2
         },
         {
           "roster_id": 10,
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
           "ties": 0,
-          "pf": 1559.9600000000003,
-          "pa": 1450.4799999999998,
-          "power_score": 0.9958,
-          "week_points": 14.7,
+          "pf": 1728.1000000000001,
+          "pa": 1580.5199999999998,
+          "power_score": 0.9409,
+          "week_points": 30.0,
           "power_rank": 3
         },
         {
           "roster_id": 4,
           "wins": 8,
-          "losses": 2,
-          "ties": 1,
-          "pf": 1612.52,
-          "pa": 1384.04,
-          "power_score": 0.9823,
-          "week_points": 0,
+          "losses": 4,
+          "ties": 0,
+          "pf": 1814.56,
+          "pa": 1675.52,
+          "power_score": 0.9367,
+          "week_points": 66.5,
           "power_rank": 4
         },
         {
           "roster_id": 8,
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "pf": 1602.1799999999998,
-          "pa": 1338.6200000000001,
-          "power_score": 0.9595,
-          "week_points": 6.0,
+          "pf": 1769.2399999999998,
+          "pa": 1535.7800000000002,
+          "power_score": 0.9165,
+          "week_points": 10.5,
           "power_rank": 5
+        },
+        {
+          "roster_id": 5,
+          "wins": 5,
+          "losses": 7,
+          "ties": 0,
+          "pf": 1548.3200000000002,
+          "pa": 1567.4199999999998,
+          "power_score": 0.7945,
+          "week_points": 106.44,
+          "power_rank": 6
         },
         {
           "roster_id": 9,
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "pf": 1302.48,
-          "pa": 1353.6,
-          "power_score": 0.8113,
-          "week_points": 0,
-          "power_rank": 6
+          "pf": 1469.3,
+          "pa": 1570.0,
+          "power_score": 0.7929,
+          "week_points": 26.02,
+          "power_rank": 7
         },
         {
-          "roster_id": 5,
+          "roster_id": 7,
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pf": 1319.72,
-          "pa": 1343.76,
-          "power_score": 0.7143,
-          "week_points": 0,
-          "power_rank": 7
+          "pf": 1600.0200000000004,
+          "pa": 1604.2799999999997,
+          "power_score": 0.7865,
+          "week_points": 78.7,
+          "power_rank": 8
+        },
+        {
+          "roster_id": 3,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "pf": 1283.7200000000003,
+          "pa": 1505.8799999999997,
+          "power_score": 0.6561,
+          "week_points": 50.9,
+          "power_rank": 9
         },
         {
           "roster_id": 12,
           "wins": 4,
-          "losses": 7,
-          "ties": 0,
-          "pf": 1267.62,
-          "pa": 1379.0400000000002,
-          "power_score": 0.7122,
-          "week_points": 0,
-          "power_rank": 8
-        },
-        {
-          "roster_id": 7,
-          "wins": 2,
-          "losses": 8,
-          "ties": 1,
-          "pf": 1366.1400000000003,
-          "pa": 1442.7199999999998,
-          "power_score": 0.6938,
-          "week_points": 0,
-          "power_rank": 9
-        },
-        {
-          "roster_id": 3,
-          "wins": 3,
           "losses": 8,
           "ties": 0,
-          "pf": 1105.38,
-          "pa": 1334.2999999999997,
-          "power_score": 0.5919,
-          "week_points": 0,
+          "pf": 1407.8999999999999,
+          "pa": 1606.88,
+          "power_score": 0.6525,
+          "week_points": 67.1,
           "power_rank": 10
         },
         {
           "roster_id": 6,
-          "wins": 1,
+          "wins": 2,
           "losses": 10,
           "ties": 0,
-          "pf": 1236.5,
-          "pa": 1443.3000000000002,
-          "power_score": 0.578,
-          "week_points": 0,
+          "pf": 1401.8000000000002,
+          "pa": 1568.5800000000004,
+          "power_score": 0.6095,
+          "week_points": 33.44,
           "power_rank": 11
         },
         {
           "roster_id": 11,
-          "wins": 2,
-          "losses": 9,
+          "wins": 1,
+          "losses": 11,
           "ties": 0,
-          "pf": 1007.6600000000002,
-          "pa": 1385.1999999999998,
-          "power_score": 0.5214,
-          "week_points": 11.0,
+          "pf": 1084.64,
+          "pa": 1547.06,
+          "power_score": 0.4239,
+          "week_points": 2.6,
           "power_rank": 12
         }
       ],
       "top_performers": [
         {
-          "pid": "9758",
-          "name": "C.J. Stroud",
-          "position": "QB",
-          "team": "HOU",
-          "points": 21.46,
-          "roster_id": 1
-        },
-        {
-          "pid": "HOU",
-          "name": "Houston Texans",
-          "position": "DEF",
-          "team": "HOU",
-          "points": 17.0,
-          "roster_id": 2
-        },
-        {
-          "pid": "10892",
-          "name": "Will Anderson Jr.",
-          "position": "DL",
-          "team": "HOU",
-          "points": 16.5,
-          "roster_id": 1
-        },
-        {
-          "pid": "7569",
-          "name": "Nico Collins",
-          "position": "WR",
-          "team": "HOU",
-          "points": 13.3,
-          "roster_id": 10
-        },
-        {
-          "pid": "9504",
-          "name": "Kayshon Boutte",
-          "position": "WR",
-          "team": "HOU",
-          "points": 11.0,
-          "roster_id": 11
-        },
-        {
-          "pid": "11685",
-          "name": "Kamari Lassiter",
-          "position": "DB",
-          "team": "HOU",
-          "points": 7.0,
-          "roster_id": 1
-        },
-        {
-          "pid": "3451",
-          "name": "Ka'imi Fairbairn",
-          "position": "K",
-          "team": "HOU",
-          "points": 6.0,
-          "roster_id": 8
-        },
-        {
-          "pid": "6813",
-          "name": "Jonathan Taylor",
+          "pid": "9221",
+          "name": "Jahmyr Gibbs",
           "position": "RB",
-          "team": "IND",
-          "points": 4.7,
-          "roster_id": 2
+          "team": "DET",
+          "points": 45.7,
+          "roster_id": 7
         },
         {
-          "pid": "12185",
-          "name": "Spencer Shrader",
-          "position": "K",
-          "team": "IND",
-          "points": 1.4,
-          "roster_id": 10
+          "pid": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "points": 37.5,
+          "roster_id": 5
+        },
+        {
+          "pid": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
+          "points": 31.8,
+          "roster_id": 1
+        },
+        {
+          "pid": "PIT",
+          "name": "Pittsburgh Steelers",
+          "position": "DEF",
+          "team": "PIT",
+          "points": 30.0,
+          "roster_id": 12
+        },
+        {
+          "pid": "11586",
+          "name": "Blake Corum",
+          "position": "RB",
+          "team": "LAR",
+          "points": 27.5,
+          "roster_id": 1
+        },
+        {
+          "pid": "3294",
+          "name": "Dak Prescott",
+          "position": "QB",
+          "team": "DAL",
+          "points": 26.54,
+          "roster_id": 5
+        },
+        {
+          "pid": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "points": 25.7,
+          "roster_id": 4
+        },
+        {
+          "pid": "11560",
+          "name": "Caleb Williams",
+          "position": "QB",
+          "team": "CHI",
+          "points": 24.3,
+          "roster_id": 4
+        },
+        {
+          "pid": "11620",
+          "name": "Rome Odunze",
+          "position": "WR",
+          "team": "CHI",
+          "points": 23.7,
+          "roster_id": 1
+        },
+        {
+          "pid": "8138",
+          "name": "James Cook III",
+          "position": "RB",
+          "team": "BUF",
+          "points": 19.0,
+          "roster_id": 1
         }
       ],
       "bottom_performers": [
         {
-          "pid": "3451",
-          "name": "Ka'imi Fairbairn",
-          "position": "K",
-          "team": "HOU",
-          "points": 6.0,
-          "roster_id": 8
+          "pid": "5045",
+          "name": "Courtland Sutton",
+          "position": "WR",
+          "team": "DEN",
+          "points": 0.9,
+          "roster_id": 6
         },
         {
-          "pid": "6813",
-          "name": "Jonathan Taylor",
+          "pid": "4866",
+          "name": "Saquon Barkley",
           "position": "RB",
-          "team": "IND",
-          "points": 4.7,
-          "roster_id": 2
+          "team": "PHI",
+          "points": 0.7,
+          "roster_id": 10
         },
         {
-          "pid": "12185",
-          "name": "Spencer Shrader",
-          "position": "K",
-          "team": "IND",
-          "points": 1.4,
-          "roster_id": 10
+          "pid": "7600",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT",
+          "points": 0.6,
+          "roster_id": 9
         }
       ],
       "highest_scorer": {
         "roster_id": 1,
-        "points": 44.96
+        "points": 136.3
       },
       "lowest_scorer": {
-        "roster_id": 9,
-        "points": 0
+        "roster_id": 11,
+        "points": 2.6
       }
     }
   ],
@@ -9447,7 +10299,7 @@
         "r": 1,
         "l": null,
         "w": null,
-        "t1": 8,
+        "t1": 4,
         "t2": 10
       },
       {
@@ -9456,14 +10308,14 @@
         "l": null,
         "w": null,
         "t1": 9,
-        "t2": 1
+        "t2": 8
       },
       {
         "m": 3,
         "r": 2,
         "l": null,
         "w": null,
-        "t1": 4,
+        "t1": 1,
         "t2": null,
         "t2_from": {
           "w": 1
@@ -9481,8 +10333,8 @@
         }
       },
       {
-        "p": 5,
         "m": 5,
+        "p": 5,
         "r": 2,
         "l": null,
         "w": null,
@@ -9496,8 +10348,8 @@
         }
       },
       {
-        "p": 1,
         "m": 6,
+        "p": 1,
         "r": 3,
         "l": null,
         "w": null,
@@ -9511,8 +10363,8 @@
         }
       },
       {
-        "p": 3,
         "m": 7,
+        "p": 3,
         "r": 3,
         "l": null,
         "w": null,
@@ -9532,7 +10384,7 @@
         "r": 1,
         "l": null,
         "w": null,
-        "t1": 7,
+        "t1": 3,
         "t2": 6
       },
       {
@@ -9541,7 +10393,7 @@
         "l": null,
         "w": null,
         "t1": 11,
-        "t2": 3
+        "t2": 7
       },
       {
         "m": 3,
